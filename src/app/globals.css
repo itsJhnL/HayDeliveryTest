@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/*
+ * Colors come from the product: baled hay, the blue twine that ties it,
+ * and the dark green of a hay field. System fonts only, so the page
+ * needs no font download on a weak rural connection.
+ */
+@theme {
+  --color-field: #f3f5ee;
+  --color-ink: #1b2a1d;
+  --color-muted: #55624f;
+  --color-line: #c9d1c0;
+  --color-pine: #24542f;
+  --color-pine-dark: #183d21;
+  --color-hay: #e2b33c;
+  --color-hay-dark: #b98a17;
+  --color-hay-wash: #fbf3d9;
+  --color-twine: #1f5fa6;
+  --color-alert: #a8261a;
+  --color-alert-wash: #fdeeeb;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-field);
+  color: var(--color-ink);
+}
